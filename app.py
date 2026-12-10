@@ -27,16 +27,27 @@ TARGET = "label"
 
 st.markdown("""
 <style>
-    .stApp { background-color: #f7f9f4; }
-    h1, h2, h3 { color: #1e5637; }
-    div[data-testid="stMetric"] {
-        background: white; padding: 14px; border-radius: 10px;
-        border: 1px solid #e2e9df;
-    }
-    .small-note { color: #66756a; font-size: 0.88rem; }
+.stApp { background-color: #f7f9f4; }
+h1, h2, h3 { color: #1e5637; }
+div[data-testid="stMetric"] {
+    background: white; padding: 14px; border-radius: 10px;
+    border: 1px solid #e2e9df;
+}
+.small-note { color: #66756a; font-size: 0.88rem; }
+
+/* Hide top-right Streamlit/GitHub toolbar */
+[data-testid="stToolbar"] {
+    visibility: hidden;
+    height: 0%;
+    position: fixed;
+}
+[data-testid="stDecoration"] {
+    visibility: hidden;
+    height: 0%;
+    position: fixed;
+}
 </style>
 """, unsafe_allow_html=True)
-
 # ------------------------------------------------------------
 # DATA LOADING AND MODEL TRAINING
 # ------------------------------------------------------------
