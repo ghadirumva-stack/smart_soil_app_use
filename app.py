@@ -35,16 +35,11 @@ div[data-testid="stMetric"] {
 }
 .small-note { color: #66756a; font-size: 0.88rem; }
 
-/* Hide top-right Streamlit/GitHub toolbar */
-[data-testid="stToolbar"] {
-    visibility: hidden;
-    height: 0%;
-    position: fixed;
-}
-[data-testid="stDecoration"] {
-    visibility: hidden;
-    height: 0%;
-    position: fixed;
+/* Hide ONLY the GitHub icon in the top-right toolbar */
+[data-testid="stToolbar"] a[href*="github.com"],
+[data-testid="stActionButtonIcon"] svg[aria-label*="GitHub"],
+header a[href*="github.com"] {
+    display: none !important;
 }
 </style>
 """, unsafe_allow_html=True)
